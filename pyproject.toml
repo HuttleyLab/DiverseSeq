@@ -81,7 +81,7 @@ dev = [
     "cogapp",
     "docformatter",
     "flit",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
     "diverse_seq[test]",
     { include-group = "doc" },
 ]
